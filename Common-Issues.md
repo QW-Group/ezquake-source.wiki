@@ -1,4 +1,30 @@
-# Audio crackling
+# Upgrading from 2.2 to 3.0
+
+## Video settings
+
+3.0 now runs at the desktop resolution by default - you can toggle this behaviour with `/vid_usedesktopres`
+
+Aspect ratios no longer need to be explicitly set.  Set `/vid_conwidth` and `/vid_conheight` to 0 and your current resolution will be scaled by `/vid_conscale` instead.
+
+ezQuake 2 required different `/fov` settings for [different monitors/resolutions](http://wiki.quakeworld.nu/Widescreen_Guide). ezQuake 3 does not, use the same fov value no matter what resolution/monitor, it will look the same, it also supports 16:9 properly.
+
+Windowed-mode console variables are now in `/vid_win_width`, `/vid_win_height`, `/vid_win_displaynumber`, to stop them independent of fullscreen settings.
+
+## Input settings
+
+`/in_mouse` has been removed, replaced with a simple switch, `/in_raw`.  Windows users using `/in_mouse 2/3` in ezQuake 2, nothing should need to be done.
+
+If you are used to `/in_mouse 1` on Windows, then set `/in_raw 0`, although we recommend keeping it on for the best input handling.
+
+## Keyboard mapping
+
+3.0 uses the same keyboard mapping as your operating system.  `/in_builtinkeymap 1` will return standard behaviour (Quake/US keyboard layout)
+
+If writing a config file where the key is important rather than the physical button ('r' to toggle radar, for instance), then set `/con_bindphysical 0` at the top of the file.
+
+# General Issues
+
+## Audio crackling
 
 ezQuake tries to give you the lowest latency sound possible.  This is achieved by provided smaller blocks of data at a higher rate.  If your system can't keep up with the demand for audio, you might hear crackling or popping noises.  There are a couple of settings you can change to find the right settings for your system.
 
@@ -7,7 +33,7 @@ ezQuake tries to give you the lowest latency sound possible.  This is achieved b
 
 > If you are familiar with older versions of the client, `/s_desiredsamples` is roughly equivalent to `s_mixahead`, which has been removed.
 
-# Config files
+## Config files
 
 Quake has used configuration files for twenty years now, and over time the rules have become somewhat complex.  `/exec config.cfg` may not do what you expect.
 
@@ -25,7 +51,7 @@ The `/path` command will list all the files & folders being searched, in order. 
 
 > If you are working with a setup that puts default configs and media in the qw folder (such as nQuake) we recommend enabling the option "Save to Profile Dir" (either through the Config menu, or with `/cfg_use_home 1`).  Otherwise the pak files in qw/ directory will override configs saved in ezquake/, and you may encounter confusing behaviour.
 
-# File search order #
+## File search order
 
 Within each of these folders, packaged files are searched in order: .wad, .pk4, .pk3, then .pak.  All files named pakX are added, where X is increasing in number starting from 0.  Then ezQuake looks for a pak.lst file.  If it finds one, all listed files are added, otherwise ezQuake will add all valid files in the folder.  (This means an empty pak.lst file will cause no custom pak files to be added).
 
@@ -33,7 +59,7 @@ When processing the pak.lst file, any pak/pk3 files starting "soft" will be igno
 
 > If you have multiple .pk3 paks with conflicting files, use a pak.lst file to specify the order.  They should be listed in ascending priority (i.e. the last entry will be search first)
 
-# Saved configuration files
+## Saved configuration files
 
 ezQuake has the option of making config files much smaller, with the `/cfg_save_unchanged` option.  When set to 0, the current value is checked against the *ezQuake* default.  If it matches, the value is not written out to the file, as it is the default anyway.  This works well, if no other package has modified the default already - the value may have already changed from the ezQuake default, so ezQuake won't include it in your config file, and you won't be able to use the config file to restore the system back to its desired state.
 
