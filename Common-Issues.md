@@ -109,3 +109,30 @@ If you have been used to playing this way for many years, going back to the corr
 ### Viewsize affects fov
 
 In 3.0, reducing the viewsize could lead to horizontal-fov getting larger as the aspect ratio increased.  This was a bug, and a fix is currently in the dev builds (download the latest nightly to compare).
+
+## Key binds
+
+In 2.2, `cl_keypad` could be set to 0, which meant all keypad buttons were remapped to standard buttons.  This has been removed, so affected configurations need to be changed:
+
+    ]/bind kp_enter X       // instead of bind enter X
+    ]/bind kp_minus X       // instead of bind - X
+
+etc.  The names to use when binding to the keypad buttons are:
+
+    Num Lock: kp_numlck or kp_numlock
+    /       : kp_slash, kp_divide
+    *       : kp_star, kp_multiply
+    -       : kp_minus
+    +       : kp_plus
+    home/7  : kp_home, kp_7
+    up/8    : kp_uparrow, kp_8
+    pgup/9  : kp_pgup, kp_9
+    left/4  : kp_leftarrow, kp_4
+    5       : kp_5
+    right/6 : kp_rightarrow, kp_6
+    end/1   : kp_end, kp_1
+    down/2  : kp_downarrow, kp_2
+    pgdwn/3 : kp_pgdn, kp_3
+    ins/0   : kp_ins, kp_0
+    del/.   : kp_del
+    enter   : kp_enter
