@@ -108,7 +108,7 @@ If you have been used to playing this way for many years, going back to the corr
 
 ### Viewsize affects fov
 
-In 3.0, reducing the viewsize could lead to horizontal-fov getting larger as the aspect ratio increased.  This was a bug, and a fix is currently in the dev builds (download the latest nightly to compare).
+In 3.0, reducing the viewsize could lead to horizontal-fov getting larger as the aspect ratio increased.  This was a bug, and a fix is in 3.0.1.  To change how a lower `/viewsize` affects the screen display, try changing the value of `/scr_fovmode` - this will decide if horizontal letterboxing is introduced to keep the aspect ratio constant (correct), or if the image should be cropped vertically (as per qwcl.exe / ezquake 2.2)
 
 ## Key binds
 
