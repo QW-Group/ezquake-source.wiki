@@ -5,14 +5,15 @@
 - Internal server updated to latest mvdsv - can now run KTX again
 
 ### Demo playback
-- Multiview: various bugs fixed.  Should now be more stable & consistent.  Inset view less buggy.
-- Linux: can now playback demo files from within .zip files
-- Cope with svc_disconnect in .qwd with no explanation given (clients kicked)
-- .dem playback doesn't break after connecting to server with protocol extensions enabled
-- Fixed rounding errors caused by long uptime on server or through long qtv connection
-- Matchless .mvd files should now play correctly
-- Multiple items timers should be spawned when player picks up second mega
-- Item timers weren't being spawned when player died with armor left over then picked up next armor
+- Multiview: various bugs fixed, particularly on the inset view
+- Can now playback demo files from within .zip files on linux systems
+- svc_disconnect in .qwd with no explanation given (clients kicked) doesn't end playback
+- Previously connecting to server with protocol extensions doesn't break .dem playback
+- Fixed rounding errors in timers caused by long server uptime or connection to QTV
+- Matchless .mvd files should now play back correctly
+- Multiple items timers spawned when player picks up second mega then falls under 100h
+- Item timers not spawned if player with mega fell under 100h but immediately picked up standard health
+- Item timers weren't being spawned when player died with armor left over, then picked up next armor
 - `/demo_jump_mark` now detects marked points by any player/spec, not just the one currently tracked
 - `/demo_jump_rewind` added, when demo mark detected the client will play this many seconds prior to the mark being inserted
 - `/demo_capture` in image mode will now also produce a .wav file of the corresponding audio
