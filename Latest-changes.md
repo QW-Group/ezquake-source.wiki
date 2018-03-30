@@ -5,7 +5,7 @@
 - Internal server updated to latest mvdsv - can now run KTX again
 
 ### Demo playback
-- Multiview: revamped, various bugs fixed.  Should now be more stable & consistent.  Inset view less buggy.
+- Multiview: various bugs fixed.  Should now be more stable & consistent.  Inset view less buggy.
 - Linux: can now playback demo files from within .zip files
 - Cope with svc_disconnect in .qwd with no explanation given (clients kicked)
 - .dem playback doesn't break after connecting to server with protocol extensions enabled
