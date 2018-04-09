@@ -53,8 +53,8 @@
 - Support for alpha-tested textures in standard Quake maps, not just halflife BSPs
 
 ### Networking/server-browser
-- Support for MVD protocol extension, improved coord accuracy for players & entity locations only
-- Support for MVD protocol extension to help with movement through teleports on high ping (`cl_pext_lagteleport` to enable)
+- Support for MVDSV protocol extension, improved coord accuracy for players & entity locations only
+- Support for MVDSV protocol extension to help with movement through teleports on high ping (`cl_pext_lagteleport` to enable)
 - Added `/cl_delay_packet_deviation` to create random variation in ping
 - Fix issues with `/cl_delay_packet` (packet loss and jerky movement) when using the internal server
 - Server browser no longer corrupts sources.txt when saving
