@@ -14,6 +14,8 @@
 - Multiple items timers spawned when player picks up second mega then falls under 100h
 - Item timers not spawned if player with mega fell under 100h but immediately picked up standard health
 - Item timers weren't being spawned when player died with armor left over, then picked up next armor
+- Trying to spectate a ghost/invalid-player now moves on to the next player, rather than 'sticking' on the current
+- `/mvd_autotrack_team` no longer sometimes switches back to generic autotrack selection
 - `/demo_jump_mark` now detects marked points by any player/spec, not just the one currently tracked
 - `/demo_jump_rewind` added, when demo mark detected the client will play this many seconds prior to the mark being inserted
 - `/demo_capture` in image mode will now also produce a .wav file of the corresponding audio
@@ -59,6 +61,8 @@
 - Fix issues with `/cl_delay_packet` (packet loss and jerky movement) when using the internal server
 - Server browser no longer corrupts sources.txt when saving
 - Server browser will now display searchstring when no servers match filter
+- Server browser no longer requires write access to folder when using URL sources
+- URL sources working in OSX again
 
 ### Input
 - `/weapon 10` and `/weapon 12` implement client-side weapon cycling
@@ -76,8 +80,12 @@
 - `/cfg_load` now respects `/con_bindphysical` setting
 - `/s_show 2` now functions in non-debug builds, if map is in standby
 
-### Other/misc
+### Build system
 - Meson build system added
+- Build no longer relies on xxd utility
+- Simple linux build script (`build-linux.sh`)
+
+### Other/misc
 - Standard connection qw:// URLs now set `/spectator 0`
 - `/s_chat_custom 0` now disables chat noises again
 - Menu: left/right now changes values, rather than changing tab
@@ -89,5 +97,6 @@
 - Fixed out-by-one bug on demo playlist
 - Buffer overflow bug in server browser fixed.
 - Buffer overflow bug in regular expression handling
-- Defaults to using 128MB rather than 32MB for heapsize
+- Defaults to using 128MB rather than 32MB for heapsize (some newer TF maps require this)
 - Team Fortress: 'flashed' state (blocking tp_msgpoint from working) wouldn't clear unless using MTFL ruleset
+
