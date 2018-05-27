@@ -5,52 +5,54 @@
 - Internal server updated to latest mvdsv - can now run KTX again
 
 ### Demo playback
-- Multiview: various bugs fixed, particularly on the inset view
+- Multi-view/QTV playback
+  - Various bugs fixed with `/cl_multiview`, particularly when using `/cl_mvinset 1`
+  - Matchless files should now play back correctly
+  - Item timer for multiple megas wasn't spawned when player holds second mega then falls under 100h
+  - Item timers weren't spawned if player with mega falls under 100h but immediately picked up standard health
+  - Item timers weren't spawned if player picked up armor after previously dying with armor left over
+  - Trying to spectate a ghost/invalid-player now moves on to the next player, rather than 'sticking' on the current
+  - `/mvd_autotrack_team` no longer sometimes switches back to generic autotrack selection
+  - `/demo_jump_mark` now detects marked points by any player/spec, not just the one currently tracked
+  - `/demo_jump_rewind` added, when demo mark detected the client will play this many seconds prior to the mark being inserted
+  - `/show keys` now works with recent server-side race demos
+  - Fixed rounding errors in item timers/game-clock caused by long server uptime or connection to QTV
+- Client disconnections in .qwd with no explanation (client kicked in KTPRO?) doesn't end playback
 - Can now playback demo files from within .zip files on linux systems
-- svc_disconnect in .qwd with no explanation given (clients kicked) doesn't end playback
-- Previously connecting to server with protocol extensions doesn't break .dem playback
-- Fixed rounding errors in timers caused by long server uptime or connection to QTV
-- Matchless .mvd files should now play back correctly
-- Multiple items timers spawned when player picks up second mega then falls under 100h
-- Item timers not spawned if player with mega fell under 100h but immediately picked up standard health
-- Item timers weren't being spawned when player died with armor left over, then picked up next armor
-- Trying to spectate a ghost/invalid-player now moves on to the next player, rather than 'sticking' on the current
-- `/mvd_autotrack_team` no longer sometimes switches back to generic autotrack selection
-- `/demo_jump_mark` now detects marked points by any player/spec, not just the one currently tracked
-- `/demo_jump_rewind` added, when demo mark detected the client will play this many seconds prior to the mark being inserted
+- `$demoname` and `$demolength` (expected length of demo in seconds) macros added to help with demo capture
+- `/cl_demospeed` now ignored during timedemo (some logic would think the game was paused)
+- Connecting to server with protocol extensions doesn't break subsequent .dem playback
 - `/demo_capture` in image mode will now also produce a .wav file of the corresponding audio
-- `/show keys` now works with recent race demos
-- `$demoname` and `$demolength` macros added
-- `/cl_demospeed` ignored during timedemo
 - `/demo_capture_background_threads` allows background writing of screenshots
 
 ### HUD
-- HUD group code improved - no longer spams error messages when picture can't be loaded
-- New compact hud mode
-- `score_enemy`, `score_team` HUD elements now respect `/teamlock` setting
-- `weaponstats` hud element added, same functionality as `/scr_weaponstats`
-- `frags` hud element has extra fliptext options, and can display fighting-game-style power bars
-- `itemsclock` hud element has option to display simple item icon instead of 'RA' etc
-- `itemsclock` can have item types filtered out (remove GA, for instance)
-- `keys` hud element can target other players when playing back .qwd file
-- Every hud element should now support the 'scale' property
-- Radar improvements (can use simpleitems for icons, show arc of fov, highlighting name fixed)
-- Added `gamesummary` hud element, flashing/counting total item pickups over match
-- Added `/scr_sbar_lowammo` option to control low ammo warning when using oldhud
+- New Hud
+  - `frags` hud element has extra fliptext options, and can display fighting-game-style power bars
+  - all hud elements should now support the 'scale' property
+  - `groups` no longer spam error messages when specified image can't be loaded
+  - `score_enemy`, `score_team` HUD elements now respect `/teamlock` setting
+  - `weaponstats` hud element added, same functionality as `/scr_weaponstats`
+  - `itemsclock` hud element has option to display simple item icon instead of 'RA' etc
+  - `itemsclock` can have item types filtered out (remove GA, for instance)
+  - `gamesummary` hud element added, flashing/counting total item pickups over match
+  - `keys` hud element can target other players when playing back .qwd file
+  - Radar can use simpleitems for icons, show arc of fov, highlighting name fixed
+- Old Hud
+  - `/scr_sbar_lowammo` option added, to control low ammo warning when using oldhud
+  - New 'compact' mode added (`/scr_compactHud 4`)
 - Improved menu scaling on high resolutions
 
 ### Renderer
-- Dynamic light performance improved (ported from fodquake)
+- dynamic lighting performance improved (ported from fodquake)
 - Can specify color of projectiles/shaft without creating custom textures (`/gl_custom_*_color`, `/gl_custom_*_fullbright`)
 - `/r_shaftalpha` now works when custom lg color set
 - `/r_rocketlightcolor` can now have an alpha element specified to control the strength of the effect
 - `/cl_gibfilter` will now filter gibbed heads even before the player respawns
-- `/gl_outline 2` option for visualising geometry (map developers only)
+- `/gl_outline 2` option for visualising geometry (cheats-enabled only, for map developers)
 - `/crosshairscale` allows larger built-in crosshairs to be built (rather than just making small images bigger)
 - `/crosshairscalemode` controls crosshair coordinates/sizes for pixel-to-pixel accuracy.
 - `/r_skincolormodedead` added, `/r_skincolormode` for corpses (-1 to use same)
-- Fix bug where `r_lerpframes` caused all statics to use frame 0 of the model file (aka: large torches on start.bsp)
-- Menu is no longer scaled 
+- `r_lerpframes` caused all statics to use frame 0 of the model file (aka: large torches on start.bsp)
 - Support for translucent players in KTX's multi-race mode
 - Support for alpha-tested textures in standard Quake maps, not just halflife BSPs
 
