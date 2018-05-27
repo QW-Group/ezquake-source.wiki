@@ -99,4 +99,4 @@
 - Buffer overflow bug in regular expression handling
 - Defaults to using 128MB rather than 32MB for heapsize (some newer TF maps require this)
 - Team Fortress: 'flashed' state (blocking tp_msgpoint from working) wouldn't clear unless using MTFL ruleset
-
+- `/fov` set by the user updates `/default_fov`
