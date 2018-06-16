@@ -5,26 +5,24 @@
 - Internal server updated to mvdsv 0.32 (can now run KTX again)
 
 ### Demo playback
-- Multi-view/QTV playback
-  - Various bugs fixed with `/cl_multiview`, particularly when using `/cl_mvinset 1`
-  - Matchless files should now play back correctly
-  - Item timer for multiple megas wasn't spawned when player holds second mega then falls under 100h
-  - Item timers weren't spawned if player with mega falls under 100h but immediately picked up standard health
-  - Item timers weren't spawned if player picked up armor after previously dying with armor left over
-  - Trying to spectate a ghost/invalid-player now moves on to the next player, rather than 'sticking' on the current
-  - `/mvd_autotrack_team` no longer sometimes switches back to generic autotrack selection
-  - `/demo_jump_mark` now detects marked points by any player/spec, not just the one currently tracked
-  - `/demo_jump_rewind` added, when demo mark detected the client will play this many seconds prior to the mark being inserted
-  - `/show keys` now works with recent server-side race demos
-  - Fixed rounding errors in item timers/game-clock caused by long server uptime or connection to QTV
-- Client disconnections in .qwd with no explanation (client kicked in KTPRO?) doesn't end playback
-- Can now playback demo files from within .zip files on linux systems
-- Connecting to server with protocol extensions doesn't break subsequent .dem playback
+- Various bugs fixed with `/cl_multiview`, particularly when using `/cl_mvinset 1`
+- Matchless .mvd files should now play back correctly
+- Trying to spectate a ghost/invalid-player now moves on to the next player, rather than 'sticking' on the current
+- `/mvd_autotrack_team` no longer sometimes switches back to generic autotrack selection
+- Item timer wasn't spawned for 2nd mega when player holds 2 megas and health falls under 100h
+- Item timer not spawned if player with mega fell under 100h but immediately picked up standard health
+- Item timer not spawned if player picked up armor after previously dying with armor left over
+- Item timers/game-clock could be incorrect on long server uptimes or long QTV connections
 - Connecting to a game in progress broadcast by QTV 1.11 should immediately set correct gametime
-- `$demoname` and `$demolength` (expected length of demo in seconds) macros added to help with demo capture
+- Connecting to server with protocol extensions doesn't break subsequent .dem playback
+- Added `$demoname` and `$demolength` (expected length of demo in seconds) macros to help with demo capture
 - `/cl_demospeed` now ignored during timedemo (some logic would think the game was paused)
 - `/demo_capture` in image mode will now also produce a .wav file of the corresponding audio
 - `/demo_capture_background_threads` allows background writing of screenshots
+- Can now playback demo files from within .zip files on linux systems
+- Client disconnections in .qwd with no explanation (client kicked in KTPRO?) doesn't end playback
+- `/demo_jump_mark` now detects marked points by any player/spec, not just the one currently tracked
+- `/demo_jump_rewind` added, when demo mark detected the client will play this many seconds prior to the mark being inserted
 
 ### HUD
 - New Hud
@@ -37,6 +35,7 @@
   - `itemsclock` can have item types filtered out (remove GA, for instance)
   - `gamesummary` hud element added, flashing/counting total item pickups over match
   - `keys` hud element can target other players when playing back .qwd file
+  - `keys` hud element now works with recent server-side race demos
   - Radar can use simpleitems for icons, show arc of fov, highlighting name fixed
 - Old Hud
   - `/scr_sbar_lowammo` option added, to control low ammo warning when using oldhud
