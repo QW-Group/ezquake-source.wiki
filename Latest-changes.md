@@ -2,7 +2,7 @@
 - Bug where some clients could crash during `/vid_restart` fixed
 - Support for large map formats (BSP29a and BSP2) added
 - FTE's VOIP support re-introduced.  Must have SDL 2.0.5 or higher for microphone support
-- Internal server updated to latest mvdsv - can now run KTX again
+- Internal server updated to mvdsv 0.32 (can now run KTX again)
 
 ### Demo playback
 - Multi-view/QTV playback
@@ -19,9 +19,10 @@
   - Fixed rounding errors in item timers/game-clock caused by long server uptime or connection to QTV
 - Client disconnections in .qwd with no explanation (client kicked in KTPRO?) doesn't end playback
 - Can now playback demo files from within .zip files on linux systems
+- Connecting to server with protocol extensions doesn't break subsequent .dem playback
+- Connecting to a game in progress broadcast by QTV 1.11 should immediately set correct gametime
 - `$demoname` and `$demolength` (expected length of demo in seconds) macros added to help with demo capture
 - `/cl_demospeed` now ignored during timedemo (some logic would think the game was paused)
-- Connecting to server with protocol extensions doesn't break subsequent .dem playback
 - `/demo_capture` in image mode will now also produce a .wav file of the corresponding audio
 - `/demo_capture_background_threads` allows background writing of screenshots
 
@@ -102,3 +103,7 @@
 - Defaults to using 128MB rather than 32MB for heapsize (some newer TF maps require this)
 - Team Fortress: 'flashed' state (blocking tp_msgpoint from working) wouldn't clear unless using MTFL ruleset
 - `/fov` set by the user updates `/default_fov`
+- Custom chat-sound selection is now only valid when spectating or watching demos
+- Rulesets that block message triggers now also block sound triggers
+- `/dir` command can take parameters to change output format (hide extensions/folders/filesize) - requested for nquake
+
