@@ -105,4 +105,4 @@
 - Custom chat-sound selection is now only valid when spectating or watching demos
 - Rulesets that block message triggers now also block sound triggers
 - `/dir` command can take parameters to change output format (hide extensions/folders/filesize) - requested for nquake
-
+- Single player games saved on non-normal difficulty may not load correctly if `<gamedir>/server.cfg` set skill
