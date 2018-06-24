@@ -2,7 +2,7 @@
 - Bug where some clients could crash during `/vid_restart` fixed
 - Support for large map formats (BSP29a and BSP2) added
 - FTE's VOIP support re-introduced.  Must have SDL 2.0.5 or higher for microphone support
-- Internal server updated to mvdsv 0.32 (can now run KTX again)
+- Internal server updated to mvdsv 0.32 (can run KTX again)
 
 ### Demo playback
 - Various bugs fixed with `/cl_multiview`, particularly when using `/cl_mvinset 1`
@@ -37,6 +37,7 @@
   - `keys` hud element can target other players when playing back .qwd file
   - `keys` hud element now works with recent server-side race demos
   - Radar can use simpleitems for icons, show arc of fov, highlighting name fixed
+  - `score_team`/`score_enemy` should match `+showteamscores` when Team Fortress team scoring detected
 - Old Hud
   - `/scr_sbar_lowammo` option added, to control low ammo warning when using oldhud
   - New 'compact' mode added (`/scr_compactHud 4`)
@@ -55,6 +56,7 @@
 - `r_lerpframes` caused all statics to use frame 0 of the model file (aka: large torches on start.bsp)
 - Support for translucent players in KTX's multi-race mode
 - Support for alpha-tested textures in standard Quake maps, not just halflife BSPs
+- `/r_lightdecayrate` controls how fast dynamic lights decay (1 = Quake default, 2 = ezQuake standard)
 
 ### Networking/server-browser
 - Support for MVDSV protocol extension, improved coord accuracy for players & entity locations only
@@ -73,14 +75,21 @@
 - `/vid_minimise_on_focus_loss` allows out of focus window to run fullscreen
 - Caps-lock keyboard status doesn't toggle when using it as a bindable key (Windows only)
 
+### Sound
+- Rulesets that block message triggers now also block sound triggers
+- Custom chat-sound selection is now only valid when spectating or watching demos
+- `/s_chat_custom 0` now disables chat noises again
+- `/s_show 2` now functions in non-debug builds, if map is in standby
+
 ### System
-- Gamma: supports ramp sizes other than 256
+- Gamma: support ramp sizes other than 256
 - Mod trying to open directory on linux now fails correctly
 - Desktop resolution scaling now handled correctly on Windows
 - `/vid_gamma_workaround` - runtime toggle of workaround to set hardware gamma on Linux
 - `/gl_gamma 0` is not treated as `/gl_gamma 1` on startup
 - `/cfg_load` now respects `/con_bindphysical` setting
-- `/s_show 2` now functions in non-debug builds, if map is in standby
+- Defaults to using 128MB rather than 32MB for heapsize (some newer TF maps require this)
+- Standard connection qw:// URLs now set `/spectator 0`
 
 ### Build system
 - Meson build system added
@@ -88,10 +97,12 @@
 - Simple linux build script (`build-linux.sh`)
 
 ### Other/misc
-- Standard connection qw:// URLs now set `/spectator 0`
-- `/s_chat_custom 0` now disables chat noises again
+- Single player games saved on non-normal difficulty should load correctly even if `<gamedir>/server.cfg` set `skill`
 - Menu: left/right now changes values, rather than changing tab
 - `/tp_msg...` commands can be used in teamplay macros
+- `/fov` set by the user updates `/default_fov`
+- 'flashed' state (blocking tp_msgpoint from working) wouldn't clear unless using MTFL ruleset (Team Fortress)
+- `/dir` command can take parameters to change output format (hide extensions/folders/filesize) - requested for nquake
 - All thread-handling now uses SDL thread functions
 - Recursive legacy commands are blocked correctly
 - Fix crash when particle time set to 0
@@ -99,10 +110,3 @@
 - Fixed out-by-one bug on demo playlist
 - Buffer overflow bug in server browser fixed.
 - Buffer overflow bug in regular expression handling
-- Defaults to using 128MB rather than 32MB for heapsize (some newer TF maps require this)
-- Team Fortress: 'flashed' state (blocking tp_msgpoint from working) wouldn't clear unless using MTFL ruleset
-- `/fov` set by the user updates `/default_fov`
-- Custom chat-sound selection is now only valid when spectating or watching demos
-- Rulesets that block message triggers now also block sound triggers
-- `/dir` command can take parameters to change output format (hide extensions/folders/filesize) - requested for nquake
-- Single player games saved on non-normal difficulty may not load correctly if `<gamedir>/server.cfg` set skill
