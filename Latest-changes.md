@@ -1,8 +1,9 @@
-### Main features updated
-- Bug where some clients could crash during `/vid_restart` fixed
+### Main features from 3.0.1
+- Internal server updated to mvdsv 0.32 (can run KTX again)
 - Support for large map formats (BSP29a and BSP2) added
 - FTE's VOIP support re-introduced.  Must have SDL 2.0.5 or higher for microphone support
-- Internal server updated to mvdsv 0.32 (can run KTX again)
+- Bug where some clients could crash during `/vid_restart` fixed
+- URL server browser sources fixed in OSX
 
 ### Demo playback
 - Various bugs fixed with `/cl_multiview`, particularly when using `/cl_mvinset 1`
@@ -70,7 +71,7 @@
 
 ### Input
 - `/weapon 10` and `/weapon 12` implement client-side weapon cycling
-- Negative `/m_accel` values now ignored
+- `/m_accel` values less than zero now ignored
 - `/vid_grab_keyboard` stops window manager keybinds from interfering with the client (or vice versa)
 - `/vid_minimise_on_focus_loss` allows out of focus window to run fullscreen
 - Caps-lock keyboard status doesn't toggle when using it as a bindable key (Windows only)
@@ -88,13 +89,8 @@
 - `/vid_gamma_workaround` - runtime toggle of workaround to set hardware gamma on Linux
 - `/gl_gamma 0` is not treated as `/gl_gamma 1` on startup
 - `/cfg_load` now respects `/con_bindphysical` setting
-- Defaults to using 128MB rather than 32MB for heapsize (some newer TF maps require this)
+- Heapsize defaults to using 128MB rather than 32MB (some newer TF maps require this)
 - Standard connection qw:// URLs now set `/spectator 0`
-
-### Build system
-- Meson build system added
-- Build no longer relies on xxd utility
-- Simple linux build script (`build-linux.sh`)
 
 ### Other/misc
 - Single player games saved on non-normal difficulty should load correctly even if `<gamedir>/server.cfg` set `skill`
@@ -103,6 +99,12 @@
 - `/fov` set by the user updates `/default_fov`
 - 'flashed' state (blocking tp_msgpoint from working) wouldn't clear unless using MTFL ruleset (Team Fortress)
 - `/dir` command can take parameters to change output format (hide extensions/folders/filesize) - requested for nquake
+- `/alias` without arguments displays the contents of the alias
+- `/con_timestamps 2` is restricted for players during the game
+- `/scr_scoreboard_drawfps` removed
+- `/ruleset qcon` (or any future ruleset that restricts sounds from server) now also restricts ktsound events
+
+### Internal
 - All thread-handling now uses SDL thread functions
 - Recursive legacy commands are blocked correctly
 - Fix crash when particle time set to 0
@@ -110,3 +112,9 @@
 - Fixed out-by-one bug on demo playlist
 - Buffer overflow bug in server browser fixed.
 - Buffer overflow bug in regular expression handling
+- Buffer overflow bug when checking if filename is valid
+
+### Build system
+- Meson build system added
+- Build no longer relies on xxd utility
+- Simple linux build script (`build-linux.sh`)
