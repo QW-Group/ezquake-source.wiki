@@ -1,3 +1,9 @@
+# Known problems
+
+### Not all windows shortcuts are disabled
+
+`sys_disablewinkeys` generally disables the Windows key and allows it to be bindable.  This stops combination keypresses such as Windows-M from minimising all windows for example, but it doesn't block Windows-L from locking the display.  There isn't a way round this (ezQuake isn't told that the L key has been pressed, so we can't block it), so if you fear you might hit those buttons in combination, google for an alternative way of disabling the Windows key instead (but then it won't be bindable)
+
 # Upgrading from 2.2 to 3.0
 
 ## Video settings
