@@ -21,9 +21,9 @@ Comparison
 |Allow timerefresh|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
 |Allow alternate player.mdl|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
 |Max network FPS|77|77|77|72|72|
-|Message triggers|&#9744; No|&#9744; No|&#9744; No|?|&#9745; Yes|
-|Packet command|&#9744; No|&#9744; No|&#9744; No|?|&#9745; Yes|
-|Fancy particles/beam|&#9744; No|&#9744; No|&#9745; Yes|?|&#9745; Yes|
+|Message triggers|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
+|Packet command|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
+|Fancy particles/beam|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
 |Allow `gl_polygonoffset`|&#9745; Yes|&#9745; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
 |Block hud picture changes|&#9744; No|&#9745; Yes|&#9744; No|&#9744; No|&#9744; No|
 |Movement scripts|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
