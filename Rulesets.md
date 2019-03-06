@@ -24,7 +24,7 @@ Comparison
 |Message triggers|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
 |Packet command|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
 |Fancy particles/beam|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
-|Allow `gl_polygonoffset`|&#9745; Yes|&#9745; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
+|Allow `gl_polygonoffset`|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
 |Block hud picture changes|&#9744; No|&#9745; Yes|&#9744; No|&#9744; No|&#9744; No|
 |Movement scripts|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
 |Allow `cl_idrive`|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
