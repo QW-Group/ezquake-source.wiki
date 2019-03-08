@@ -23,7 +23,8 @@ Comparison
 |Max network FPS|77|77|77|72|72|
 |Message triggers|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
 |Packet command|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
-|Fancy particles/beam|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
+|Fancy particles|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
+|Transparent LG beam|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
 |Allow `gl_polygonoffset`|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
 |Allow hud picture changes|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
 |Movement scripts|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
