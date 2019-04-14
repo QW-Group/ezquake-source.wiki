@@ -6,6 +6,9 @@
 
 # nQuake problems
 
+#### "ezQuake over-writes some HUD console variables when I save my config"
+#### "vid_vsync is set to 1 when I join a server as spectator"
+
 [nQuake](https://nquake.com/) is a great way to get playing Quake online quickly, but has some confusing features that might get in your way when you want to edit your config.  If you have trouble with "ezQuake over-writes some HUD console variables when I save my config", check that nQuake isn't over-writing those values as you connect to the server.  nquake will attempt to change your HUD as you connect to servers in different modes - to disable this, clear the following aliases: `f_demostart`, `on_enter`, `on_enter_ffa`, `on_enter_ctf`, `on_spec_enter`.  Or comment out the offending aliases in `default.cfg` in `qw/nquake.pk3`.
 
 # Upgrading from 2.2 to 3.0
