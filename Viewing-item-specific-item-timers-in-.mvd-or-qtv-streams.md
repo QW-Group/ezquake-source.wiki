@@ -45,4 +45,6 @@ This is a simple script file naming items at certain coordinates.  If you name a
 
 The matchstart_XXX.cfg scripts I used can be downloaded [here](https://drive.google.com/open?id=1a04qfZVGZnthD4Ms7iydwCI8K2fkM2_E)
 
+Also you can set different colors for RL & LG packs with `/gl_custom_rlpack_color` and `/gl_custom_rlpack_color` respectively.  The additional data required for this functionality is not sent to normal connected clients (only qtv-stream & .mvd).
+
 `// meag (23rd December 2019)`
