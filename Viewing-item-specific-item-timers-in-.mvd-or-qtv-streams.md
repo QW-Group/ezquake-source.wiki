@@ -43,4 +43,6 @@ mvd_name_item 2800 -32 -96 ya "tele ya"
 
 This is a simple script file naming items at certain coordinates.  If you name an item it is always shown-on/added-to the items list.  To get a list of the co-ordinates of each item, load up a .mvd and type `mvd_list_items` at the console.
 
+The matchstart_XXX.cfg scripts I used can be downloaded [here](https://drive.google.com/open?id=1a04qfZVGZnthD4Ms7iydwCI8K2fkM2_E)
+
 `// meag (23rd December 2019)`
