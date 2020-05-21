@@ -35,6 +35,7 @@ Comparison
 |Allow `cl_c2spps`|&#9744; No|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|
 |Flat textures|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9744; No|&#9745; Yes|
 |r_fullbrightskins|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9744; No|&#9745; Yes|
+|enemyforceskins|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9745; Yes|
 
 Notes
 - `Max network FPS` only takes effect if the server doesn't specify a value
