@@ -10,3 +10,6 @@ The sourceforge bug tracker and feature request tracker will be obsoleted in fav
 [Suggest an idea](https://github.com/ezQuake/ezquake-source/issues/new?assignees=&labels=&template=feature_request.md&title=REQ%3A+%3Cdescription%3E) for this project
 
 Example: a request of adding AFK text to scoreboard would look something like "REQ: Add AFK text to scoreboard when player is afk"
+
+### Get in touch with developers
+Join [Quakeworld Discord](http://discord.quake.world/) and hop into #dev-corner.
