@@ -1,5 +1,5 @@
-# Update 2020-05-25:
-Welcome to the ezQuake wiki!
+_Updated 2020-05-25_
+### Welcome to the ezQuake wiki!
 
 The sourceforge bug tracker and feature request tracker will be obsoleted in favour of github issues. Please use the github issues page instead from now on:
 
