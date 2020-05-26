@@ -17,7 +17,7 @@ Comparison
 |Outline world|&#9744; No|&#9744; No|&#9744; No|&#9744; No|&#9744; No|Cheats-only|
 |Outline backpacks|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
 |Outline eyes/lightning|&#9744; No|&#9744; No|&#9744; No|&#9744; No|&#9744; No|
-|Outline other models|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
+|Outline other models|&#9744; No(1)|&#9744; No|&#9744; No(1)|&#9745; Yes|&#9745; Yes|
 |Allow timerefresh|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
 |Allow alternate player.mdl|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
 |Max network FPS|77|77|77|72|72|
@@ -36,6 +36,8 @@ Comparison
 |Flat textures|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9744; No|&#9745; Yes|
 |r_fullbrightskins|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9744; No|&#9745; Yes|
 |enemyforceskins|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9745; Yes|
+
+(1) Allowable in 3.1/3.5, blocked since 3.2/3.6 until a replacement found
 
 Notes
 - `Max network FPS` only takes effect if the server doesn't specify a value
