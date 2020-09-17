@@ -36,6 +36,7 @@ Comparison
 |Flat textures|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9744; No|&#9745; Yes|
 |r_fullbrightskins|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9744; No|&#9745; Yes|
 |enemyforceskins|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9745; Yes|
+|Allow %e/%o reporting|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9744; No|&#9745; Yes|
 
 (1) Allowable in 3.1/3.5, blocked since 3.2/3.6 until a replacement found
 
