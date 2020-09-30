@@ -1,6 +1,8 @@
+# Rulesets
+
 Rulesets restrict or disable functionality in the client, to allow a player to ensure their settings are tournament legal.  The client has one ruleset active at all times, and cannot be changed when connected to the server.  The client will announce the currently active ruleset when replying to `f_ruleset` requests.
 
-Rulesets available
+### Rulesets available
 
 - `default` - most permissive, not valid for any tournaments
 - `smackdown` - the most common, named after the 4v4 tournament
@@ -8,7 +10,7 @@ Rulesets available
 - `thunderdome` - more permissive than smackdown, named after the duel tournament
 - `mtfl` - Moscow Team Fortress League, very Team Fortress specific
 
-Comparison
+### Functionality
 
 |Functionality|Smackdown|Qcon|Thunderdome|MTFL|Default|
 |-------------|---------|----|-----------|----|-------|
@@ -43,3 +45,33 @@ Comparison
 Notes
 - `Max network FPS` only takes effect if the server doesn't specify a value
 - `Flat textures`: `/r_drawflat`, `/gl_textureless`, `/gl_picmip`, `/gl_max_size` are restricted to block this
+
+### Explanation
+
+|Functionality|Reason for restriction|Examples|
+|-------------|----------------------|--------|
+|Simple backpacks|Enhances visibility of backpacks|[4v4](https://www.dropbox.com/s/46u1c6zdlvv268b/20200426_214610.mp4?dl=0), [other pov](https://www.dropbox.com/s/chsbw3gb44d0r6y/20200426_215909.mp4?dl=0)|
+|Textured backpacks|Enhances visibility of backpacks||
+|Flat textures|World/item visibility|
+|Outline backpacks|Enhances visibility of backpacks, potentially through walls on buggy drivers||
+|Outline other models|High outline values make objects easier to see, and can be seen through walls on buggy drivers|
+|Outline eyes/lightning|Outline makes eyes easier to see... need to test LG|
+|Outline world|Map-making function, shows platforms/doors moving behind other walls|
+|Allow timerefresh|Is this due to a historic bug?  need to look into.  Pretty sure timerefresh is broken on new drivers anyway with all the buffering|
+|Allow alternate player.mdl|Captain Bubs model|[forum post](https://www.quakeworld.nu/forum/topic/6073)|
+|Max network FPS|Player physics is applied each frame, high frames = higher acceleration - only used if server doesn't specify||
+|Message triggers|Can be used to remotely start sound timers, exploit %e reporting?|
+|Packet command|Could be used to fire events in other programs (pangela?... bgnr tested this)|
+|Fancy particles/sparks|Can be used to turn off LG beam/particles, eliminating other players ability to blind you|
+|Transparent LG beam|Can be used to turn off LG beam/particles, eliminating other players ability to blind you|
+|Allow `r_shiftbeam`|Unsure - possibly another anti-no-lg-beam?|
+|Allow `gl_polygonoffset`|Unsure, possibly buggy drivers?|
+|Allow hud picture changes|General policy that you cannot post notes/permanent messages to yourself to set item timers etc|
+|Allow `cl_hud`|General policy that you cannot post notes/permanent messages to yourself to set item timers etc|
+|Movement scripts|Blocks automated rocket jumping/strafing etc|
+|Allow `cl_idrive`|Removes penalty for pressing left&right at same time (was originally a movement script)|
+|Allow `cl_rollalpha`|Opponents tilt but player view doesn't - used to see opponent coming round corner|
+|Allow `cl_c2spps`|Restricts number of outgoing client>server packets - used in TF to stop landing noises (mvdsv bug when duplicating 3rd packet?)|
+|r_fullbrightskins|Basic visibility of opponents|
+|enemyforceskins|Allows enemies to be uniquely identified by different skins (easier to track who has item or is weak etc)|
+|Allow %e/%o reporting|Qizmo/cheapo report of how many enemies/friends in last network packet|
