@@ -28,7 +28,7 @@
 - If logins are optional, `/cmd login <username>` will start the process (you should see 'challenge stored')
 - Alt-tab back to web browser, refresh page and click on 'Messages' in top-right corner (it should have a star next to it)
 - Click on the message from badplace.eu bot
-- You should see an explanation of how to authenticate: typically copy & paste the `/cmd challenge-response ...` line into QuakeWorld client
+- You should see an explanation of how to authenticate: typically copy & paste the `/cmd login-response ...` line into QuakeWorld client
 - The server will verify the response on the badplace.eu server, and log you in
 
 #### Process (old clients, authenticate via web browser at https://badplace.eu/)
