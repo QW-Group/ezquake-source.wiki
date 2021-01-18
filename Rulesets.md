@@ -19,7 +19,7 @@ Rulesets restrict or disable functionality in the client, to allow a player to e
 |Outline world|&#9744; No|&#9744; No|&#9744; No|&#9744; No|&#9744; No|Cheats-only|
 |Outline backpacks|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
 |Outline eyes/lightning|&#9744; No|&#9744; No|&#9744; No|&#9744; No|&#9744; No|
-|Outline other models|&#9744; No(1)|&#9744; No|&#9744; No(1)|&#9745; Yes|&#9745; Yes|
+|Outline other models|&#9744; No(1)|&#9744; No|&#9744; Yes|&#9745; Yes|&#9745; Yes|
 |Allow timerefresh|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
 |Allow alternate player.mdl|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
 |Max network FPS|77|77|77|72|72|
