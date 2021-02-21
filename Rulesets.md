@@ -33,6 +33,7 @@ Rulesets restrict or disable functionality in the client, to allow a player to e
 |Allow `cl_idrive`|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
 |Allow `cl_hud`|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
 |Allow `cl_rollalpha`|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
+|Limit `cl_rollangle`|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9744; No|&#9744; No|
 |Allow `r_shiftbeam`|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
 |Allow `cl_c2spps`|&#9744; No|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|
 |Flat textures|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9744; No|&#9745; Yes|
