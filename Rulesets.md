@@ -19,7 +19,8 @@ Rulesets restrict or disable functionality in the client, to allow a player to e
 |Outline world|&#9744; No|&#9744; No|&#9744; No|&#9744; No|&#9744; No|Cheats-only|
 |Outline backpacks|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
 |Outline eyes/lightning|&#9744; No|&#9744; No|&#9744; No|&#9744; No|&#9744; No|
-|Outline other models|&#9744; No(1)|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
+|Outline other models|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
+|Outline map edges|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
 |Allow timerefresh|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
 |Allow alternate player.mdl|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
 |Max network FPS|77|77|77|72|72|
@@ -55,7 +56,8 @@ Notes
 |Textured backpacks|Enhances visibility of backpacks||
 |Flat textures|World/item visibility|
 |Outline backpacks|Enhances visibility of backpacks, potentially through walls on buggy drivers||
-|Outline other models|High outline values make objects easier to see, and can be seen through walls on buggy drivers|
+|Outline other models|`/gl_outline 1` High outline values make objects easier to see|
+|Outline map edges|`/r_fx_geometry 1` map edges have a contour|
 |Outline eyes/lightning|Outline makes eyes easier to see... need to test LG|
 |Outline world|Map-making function, shows platforms/doors moving behind other walls|
 |Allow timerefresh|Is this due to a historic bug?  need to look into.  Pretty sure timerefresh is broken on new drivers anyway with all the buffering|
