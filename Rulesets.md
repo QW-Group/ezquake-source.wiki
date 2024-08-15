@@ -9,38 +9,39 @@ Rulesets restrict or disable functionality in the client, to allow a player to e
 - `qcon` - strictest ruleset, created for the QuakeCon 2016 2v2 tournament
 - `thunderdome` - more permissive than smackdown, named after the duel tournament
 - `mtfl` - Moscow Team Fortress League, very Team Fortress specific
+- `2024` -  [Unpublished] - clone of smackdown, with `cl_idrive` allowed
 
 ### Functionality
 
-|Functionality|Smackdown|Qcon|Thunderdome|MTFL|Default|
-|-------------|---------|----|-----------|----|-------|
-|Textured backpacks|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
-|Simple backpacks|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
-|Outline world|&#9744; No|&#9744; No|&#9744; No|&#9744; No|&#9744; No|Cheats-only|
-|Outline backpacks|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
-|Outline eyes/lightning|&#9744; No|&#9744; No|&#9744; No|&#9744; No|&#9744; No|
-|Outline other models|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
-|Outline map edges|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
-|Allow timerefresh|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
-|Allow alternate player.mdl|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
-|Max network FPS|77|77|77|72|72|
-|Message triggers|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
-|Packet command|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
-|Fancy particles/sparks|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
-|Transparent LG beam|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
-|Allow `gl_polygonoffset`|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
-|Allow hud picture changes|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
-|Movement scripts|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
-|Allow `cl_idrive`|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
-|Allow `cl_hud`|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
-|Allow `cl_rollalpha`|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
-|Limit `cl_rollangle`|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9744; No|&#9744; No|
-|Allow `r_shiftbeam`|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|
-|Allow `cl_c2spps`|&#9744; No|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|
-|Flat textures|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9744; No|&#9745; Yes|
-|r_fullbrightskins|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9744; No|&#9745; Yes|
-|enemyforceskins|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9745; Yes|
-|Allow %e/%o reporting|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9744; No|&#9745; Yes|
+|Functionality|Smackdown|Qcon|Thunderdome|MTFL|Default|2024|
+|-------------|---------|----|-----------|----|-------|----|
+|Textured backpacks|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9744; No|
+|Simple backpacks|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9744; No|
+|Outline world|&#9744; No|&#9744; No|&#9744; No|&#9744; No|&#9744; No|&#9744; No|
+|Outline backpacks|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9744; No|
+|Outline eyes/lightning|&#9744; No|&#9744; No|&#9744; No|&#9744; No|&#9744; No|&#9744; No|
+|Outline other models|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9745; Yes|
+|Outline map edges|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9745; Yes|
+|Allow timerefresh|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9744; No|
+|Allow alternate player.mdl|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9745; Yes|
+|Max network FPS|77|77|77|72|72|77|
+|Message triggers|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9744; No|
+|Packet command|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9744; No|
+|Fancy particles/sparks|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9744; No|
+|Transparent LG beam|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9744; No|
+|Allow `gl_polygonoffset`|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9745; Yes|
+|Allow hud picture changes|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9745; Yes|
+|Movement scripts|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9744; No|
+|Allow `cl_idrive`|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|
+|Allow `cl_hud`|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9744; No|
+|Allow `cl_rollalpha`|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9744; No|
+|Limit `cl_rollangle`|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9744; No|&#9744; No|&#9745; Yes|
+|Allow `r_shiftbeam`|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9745; Yes|&#9744; No|
+|Allow `cl_c2spps`|&#9744; No|&#9744; No|&#9744; No|&#9744; No|&#9745; Yes|&#9744; No|
+|Flat textures|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|
+|r_fullbrightskins|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|
+|enemyforceskins|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9745; Yes|
+|Allow %e/%o reporting|&#9745; Yes|&#9745; Yes|&#9745; Yes|&#9744; No|&#9745; Yes|&#9745; Yes|
 
 (1) Allowable in 3.1/3.5, blocked since 3.2/3.6 until a replacement found
 
